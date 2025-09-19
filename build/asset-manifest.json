@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/maruuuuuuithub/my-react-site/static/css/main.d3a3356b.css",
+    "main.js": "/maruuuuuuithub/my-react-site/static/js/main.aa1c7fe4.js",
+    "static/js/488.3b629d39.chunk.js": "/maruuuuuuithub/my-react-site/static/js/488.3b629d39.chunk.js",
+    "index.html": "/maruuuuuuithub/my-react-site/index.html",
+    "main.d3a3356b.css.map": "/maruuuuuuithub/my-react-site/static/css/main.d3a3356b.css.map",
+    "main.aa1c7fe4.js.map": "/maruuuuuuithub/my-react-site/static/js/main.aa1c7fe4.js.map",
+    "488.3b629d39.chunk.js.map": "/maruuuuuuithub/my-react-site/static/js/488.3b629d39.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3a3356b.css",
+    "static/js/main.aa1c7fe4.js"
+  ]
+}
